@@ -1,0 +1,13 @@
+client_id,profile,ticker,asset_class,quantity,avg_price,currency,duration_years
+client_42,moderado,PETR4,equity,12000,28.50,BRL,
+client_42,moderado,VALE3,equity,2000,62.10,BRL,
+client_42,moderado,ITUB4,equity,2500,31.40,BRL,
+client_42,moderado,BBDC4,equity,2500,14.80,BRL,
+client_42,moderado,WEGE3,equity,1200,38.90,BRL,
+client_42,moderado,NTNB2035,fixed_income,100,3850.00,BRL,7.8
+client_42,moderado,NTNB2030,fixed_income,60,3420.00,BRL,5.2
+client_42,moderado,LTN2027,fixed_income,150,860.00,BRL,2.4
+client_42,moderado,CDB_BANCO_X_2028,fixed_income,120,1050.00,BRL,3.9
+client_42,moderado,USDBRL,fx,35000,5.15,USD,
+client_42,moderado,EURBRL,fx,5000,5.55,EUR,
+client_42,moderado,CASH_BRL,cash,200000,1.00,BRL,

@@ -1,0 +1,13 @@
+ticker,price,asset_class,currency
+PETR4,30.10,equity,BRL
+VALE3,63.75,equity,BRL
+ITUB4,32.05,equity,BRL
+BBDC4,14.20,equity,BRL
+WEGE3,41.60,equity,BRL
+NTNB2035,3920.00,fixed_income,BRL
+NTNB2030,3480.00,fixed_income,BRL
+LTN2027,880.00,fixed_income,BRL
+CDB_BANCO_X_2028,1062.00,fixed_income,BRL
+USDBRL,5.22,fx,USD
+EURBRL,5.64,fx,EUR
+CASH_BRL,1.00,cash,BRL

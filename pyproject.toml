@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio-analysis-system"
+version = "0.1.0"
+description = "Sistema agentico educacional de analise de carteira orquestrado por Claude."
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [{ name = "Quantique Education" }]
+license = { text = "MIT" }
+dependencies = [
+    "anthropic>=0.40.0",
+    "python-dotenv>=1.0.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "jupyter>=1.0.0",
+]
+
+[project.scripts]
+portfolio-analysis = "orchestrator.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+pythonpath = ["src"]

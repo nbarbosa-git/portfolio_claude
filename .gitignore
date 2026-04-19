@@ -1,0 +1,38 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Artefatos de runtime
+data/state/*.json
+data/state/*.jsonl
+reports/*.md
+reports/*.json
+!data/state/.gitkeep
+!reports/.gitkeep
+
+# Editores
+.vscode/
+.idea/
+*.swp
+.DS_Store
